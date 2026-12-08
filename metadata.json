@@ -1,0 +1,6 @@
+{
+  "name": "Mindcraft 3D",
+  "description": "Original 3D block world sandbox game UI featuring world creation, multiplayer, crafting, inventory, character skins, and live 3D voxel gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

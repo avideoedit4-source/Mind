@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Mindcraft 3D</string>
+    <string name="home_play_game">Play Game</string>
+    <string name="home_create_new_world">Create New World</string>
+    <string name="home_select_world">Select World</string>
+    <string name="home_multiplayer">Multiplayer</string>
+    <string name="home_character">Character</string>
+    <string name="home_marketplace">Marketplace</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_exit_game">Exit Game</string>
+
+    <string name="screen_create_new_world">Create New World</string>
+    <string name="screen_world_selection">World Selection</string>
+    <string name="screen_character_selection">Character Selection</string>
+    <string name="screen_inventory">Inventory</string>
+    <string name="screen_crafting_table">Crafting Table</string>
+    <string name="screen_multiplayer">Multiplayer</string>
+    <string name="screen_friends">Friends</string>
+    <string name="screen_game_settings">Game Settings</string>
+    <string name="screen_audio_settings">Audio Settings</string>
+    <string name="screen_graphics_settings">Graphics Settings</string>
+    <string name="screen_language_settings">Language Settings</string>
+    <string name="screen_privacy_policy">Privacy Policy</string>
+    <string name="screen_save_world">Save World</string>
+    <string name="screen_exit_game">Exit Game</string>
+    <string name="screen_marketplace">Marketplace</string>
+
+    <string name="hud_health">Health</string>
+    <string name="hud_hunger">Hunger</string>
+    <string name="hud_jump">Jump</string>
+    <string name="hud_attack">Attack</string>
+    <string name="hud_break_block">Break Block</string>
+    <string name="hud_place_block">Place Block</string>
+    <string name="hud_inventory">Inventory</string>
+    <string name="hud_crafting">Crafting</string>
+    <string name="hud_map">Map</string>
+    <string name="hud_pause_game">Pause Game</string>
+</resources>
